@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Energy Support & Comparison Helpline - 2026</title>
+    <meta name="description" content="Independent helpline for energy billing support and rate comparisons for major providers including FPL, Duke, Xcel, and Entergy.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* --- CORE STYLES --- */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; line-height: 1.6; color: #333; background-color: #f8f9fa; padding-bottom: 85px; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 15px; }
+        a { text-decoration: none; transition: 0.3s; }
+
+        /* --- GOOGLE ADS COMPLIANCE BAR --- */
+        .policy-header { background: #003366; color: #fff; padding: 8px; text-align: center; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+
+        /* --- HEADER --- */
+        header { background: #fff; padding: 12px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 1000; }
+        .nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.4rem; font-weight: 900; color: #003366; }
+        .logo span { color: #28a745; }
+        .h-phone { font-weight: 800; color: #003366; font-size: 1.1rem; border: 2px solid #003366; padding: 6px 12px; border-radius: 4px; display: flex; align-items: center; gap: 8px; }
+
+        /* --- HERO --- */
+        .hero { background: #003366; color: white; padding: 45px 0; text-align: center; }
+        .hero h1 { font-size: 2.2rem; margin-bottom: 10px; padding: 0 10px; }
+        .hero p { font-size: 1.1rem; opacity: 0.9; margin-bottom: 25px; }
+
+        /* --- PRIMARY BUTTON --- */
+        .btn-call { display: inline-flex; align-items: center; justify-content: center; background: #28a745; color: white; padding: 16px 32px; border-radius: 50px; font-weight: 800; font-size: 1.2rem; box-shadow: 0 5px 15px rgba(40,167,69,0.4); border: none; cursor: pointer; }
+        .btn-call:hover { transform: translateY(-2px); background: #218838; }
+        .pulse { animation: pulse-green 2s infinite; }
+        @keyframes pulse-green { 0% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.7); } 70% { box-shadow: 0 0 0 15px rgba(40, 167, 69, 0); } 100% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0); } }
+
+        /* --- TABLE SECTION --- */
+        .table-section { margin-top: -30px; background: white; border-radius: 12px; box-shadow: 0 8px 25px rgba(0,0,0,0.1); overflow: hidden; }
+        .p-table { width: 100%; border-collapse: collapse; }
+        .p-table th { background: #f1f3f5; padding: 15px; text-align: left; font-size: 0.8rem; color: #666; text-transform: uppercase; border-bottom: 2px solid #eee; }
+        .p-table td { padding: 18px; border-bottom: 1px solid #eee; vertical-align: middle; }
+        .provider-cell { display: flex; align-items: center; gap: 12px; }
+        .p-icon { width: 42px; height: 42px; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 900; font-size: 1.1rem; }
+        
+        .btn-table { background: #28a745; color: white; padding: 8px 12px; border-radius: 4px; font-size: 0.85rem; font-weight: 700; display: block; text-align: center; }
+
+        /* --- FOOTER & COMPLIANCE --- */
+        footer { background: #fff; padding: 40px 0; margin-top: 40px; border-top: 1px solid #eee; text-align: center; }
+        .footer-links { margin-bottom: 20px; }
+        .footer-links a { margin: 0 10px; color: #003366; font-size: 0.85rem; font-weight: 600; }
+        .disclaimer { font-size: 0.75rem; color: #888; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 0 15px; }
+
+        /* --- STICKY MOBILE --- */
+        .sticky-footer { position: fixed; bottom: 0; left: 0; width: 100%; background: #fff; padding: 10px; box-shadow: 0 -4px 12px rgba(0,0,0,0.1); z-index: 2000; display: none; }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.7rem; }
+            .hide-mobile { display: none; }
+            .p-table td { display: block; width: 100%; text-align: center; padding: 12px; }
+            .provider-cell { justify-content: center; margin-bottom: 8px; }
+            .sticky-footer { display: block; }
+            .btn-call { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="policy-header">Independent Energy Assistance Portal - Not Affiliated with Official Utilities</div>
+
+    <header>
+        <div class="container nav">
+            <a href="#" class="logo"><i class="fas fa-bolt"></i> Energy<span>Helpline</span></a>
+            <a href="tel:800-230-0577" class="h-phone hide-mobile"><i class="fas fa-phone-alt"></i> (800) 230-0577</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>National Energy Assistance Line</h1>
+            <p>Connect with a specialist for billing support or to compare regional energy rates.</p>
+            <a href="tel:800-230-0577" class="btn-call pulse">
+                <i class="fas fa-phone-volume"></i> (800) 230-0577
+            </a>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="table-section">
+            <table class="p-table">
+                <thead>
+                    <tr>
+                        <th>Energy Provider</th>
+                        <th class="hide-mobile">Region</th>
+                        <th class="hide-mobile">Rating</th>
+                        <th>Options</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><div class="provider-cell"><div class="p-icon" style="background:#0072bc;">F</div><strong>FPL (NextEra)</strong></div></td>
+                        <td class="hide-mobile">Florida</td>
+                        <td class="hide-mobile">★★★★★ 4.9</td>
+                        <td><a href="tel:800-230-0577" class="btn-table">Billing Support</a></td>
+                    </tr>
+                    <tr>
+                        <td><div class="provider-cell"><div class="p-icon" style="background:#00a1df;">D</div><strong>Duke Energy</strong></div></td>
+                        <td class="hide-mobile">NC, SC, FL, OH</td>
+                        <td class="hide-mobile">★★★★☆ 4.7</td>
+                        <td><a href="tel:800-230-0577" class="btn-table">Billing Support</a></td>
+                    </tr>
+                    <tr>
+                        <td><div class="provider-cell"><div class="p-icon" style="background:#ffcc00; color:#333;">X</div><strong>Xcel Energy</strong></div></td>
+                        <td class="hide-mobile">MN, CO, TX, WI</td>
+                        <td class="hide-mobile">★★★★★ 4.8</td>
+                        <td><a href="tel:800-230-0577" class="btn-table">Billing Support</a></td>
+                    </tr>
+                    <tr>
+                        <td><div class="provider-cell"><div class="p-icon" style="background:#0056b3;">E</div><strong>Entergy</strong></div></td>
+                        <td class="hide-mobile">LA, AR, MS, TX</td>
+                        <td class="hide-mobile">★★★★☆ 4.6</td>
+                        <td><a href="tel:800-230-0577" class="btn-table">Billing Support</a></td>
+                    </tr>
+                    <tr>
+                        <td><div class="provider-cell"><div class="p-icon" style="background:#cc0000;">S</div><strong>Southern Co.</strong></div></td>
+                        <td class="hide-mobile">GA, AL, MS</td>
+                        <td class="hide-mobile">★★★★☆ 4.7</td>
+                        <td><a href="tel:800-230-0577" class="btn-table">Billing Support</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="contact.html">Contact Us</a> |
+                <a href="privacy.html">Privacy Policy</a> |
+                <a href="terms.html">Terms of Service</a>
+            </div>
+            <div class="disclaimer">
+                <p><strong>ADVERTISING DISCLOSURE:</strong> EnergyHelpline (MyEtnergyUSA) is an independent marketing portal. We are <strong>not</strong> a utility company and are not affiliated with, sponsored by, or authorized by Entergy, Xcel Energy, Duke Energy, FPL, or Southern Company. We provide a referral service connecting consumers with independent energy consultants and third-party support services. All logos and brands are property of their respective owners. Calls to 800-230-0577 may be routed to licensed specialists who can assist with billing reviews or service comparisons. This site does not process payments directly.</p>
+            </div>
+            <p style="margin-top:20px; font-size: 0.8rem; color: #aaa;">© 2026 MyEtnergyUSA. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div class="sticky-footer">
+        <a href="tel:800-230-0577" class="btn-call pulse" style="width: 100%; border-radius: 8px;">
+            <i class="fas fa-phone-alt"></i> CALL SUPPORT NOW
+        </a>
+    </div>
+
+</body>
+</html>
